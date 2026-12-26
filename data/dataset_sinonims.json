@@ -1,0 +1,51 @@
+{
+  "plat": {
+    "carn_greixosa":    ["entrecot", "mitjana", "vedella", "hamburguesa", "xai", "carn", "rostit", "chuleton", "costella", "botifarra", "confit", "corder", "llom", "porc"],
+    "carn_magra":       ["pollastre", "gall dindi", "conill", "pit", "filet", "pit de pollastre", "turkey", "chicken"],
+    "peix_blanc":       ["llobarro", "orada", "lluç", "bacalla", "peix blanc", "peixet", "peix", "llenguado", "rap", "turbot", "merluza"],
+    "peix_blau":        ["salmo", "tonyina", "sardina", "verat", "bonitol", "anxova", "seito", "atun", "salmon"],
+    "marisc":           ["gamba", "gambes", "gambetes", "llagosti", "musclo", "cloissa", "marisc", "cigala", "cranc", "calamars", "llagosta", "percebes", "cloises", "bivalves"],
+    "menjar_picant":    ["mexica", "indi", "curri", "picant", "tacos", "xili", "kebab", "wasabi", "sriracha", "tajin", "curry", "thai"],
+    "pasta_tomaquet":   ["bolonyesa", "napolitana", "macarrons", "espaguetis", "pizza", "tomaquet", "arrabiata", "pasta", "lasanya", "penne"],
+    "pasta_formatge":   ["carbonara", "risotto", "nata", "gratinada", "bechamel", "quatre formatges", "crema de formatge", "pasta crema", "pasta nata"],
+    "sushi":            ["sushi", "sashimi", "maki", "nigiri", "japonesa", "soja", "temaki", "uramaki", "japones", "ramen"],
+    "brasa":            ["brasa", "barbacoa", "graella", "fumat", "planxa", "bbq", "grill"],
+    "fregit":           ["fregit", "fregida", "croquetes", "arrebossat", "tempura", "patates fregides", "frito", "rebozado"],
+    "amanida":          ["amanida", "verdures", "enciam", "tomaquets", "cesar", "mixta", "verdes", "ensalada"],
+    "arros_marisc":     ["arros", "paella", "fideua", "fideus", "risotto marisc", "arros negre"],
+    "formatge_curat":   ["formatge curat", "manchego", "idiazabal", "parmesan", "gruyere", "emmental", "curado", "curat"],
+    "formatge_blau":    ["formatge blau", "roquefort", "gorgonzola", "cabrales", "stilton", "blau", "azul"],
+    "postres_xocolata": ["xocolata", "coulant", "brownie", "fondue xocolata", "mousse xocolata", "trufa", "chocolate"],
+    "postres_fruita":   ["fruita", "sorbete", "gelat fruita", "maduixa", "nabiu", "mango", "tarta fruita", "fruites"],
+    "ostra":            ["ostres fresques", "ostra fresca", "plateau ostres"],
+    "rostit":           ["rostit", "pernil", "assada", "estofat", "guisat", "cocido"],
+    "forn":             ["forn", "horneada", "al forn", "hornejat", "al horno"],
+    "alt":              ["car", "premium", "luxe", "exclusiu", "celebracio", "especial", "capritx", "boda", "aniversari", "alt pressupost", "pressupost alt"],
+    "baix":             ["barat", "economic", "oferta", "dia a dia", "assequible", "normal", "quotidià", "econòmic", "barato", "poc pressupost", "pressupost baix", "no tinc molt pressupost"]
+  },
+  "beguda_explicita": {
+    "rioja":       ["rioja"],
+    "ribera":      ["ribera", "ribera del duero", "duero"],
+    "priorat":     ["priorat", "priorato"],
+    "penedes":     ["penedes", "penedès"],
+    "cava":        ["cava", "corpinnat"],
+    "blanc":       ["vi blanc", "white wine", "vino blanco"],
+    "negre":       ["vi negre", "vino tinto", "red wine"],
+    "rosat":       ["rosat", "rose", "rosé", "vino rosado"],
+    "champagne":   ["champagne", "xampany"],
+    "albarino":    ["albarino", "albariño", "rias baixas"]
+  },
+  "do_origen": {
+    "priorat":     ["priorat", "priorato"],
+    "penedes":     ["penedes", "penedès", "catala", "catalans", "cataluny", "cellers catalans"],
+    "cava":        ["cava", "corpinnat"],
+    "rias_baixas": ["rias baixas", "rías baixas", "galicia", "albariño", "albarino"],
+    "ribera":      ["ribera del duero", "ribera"],
+    "rioja":       ["rioja", "la rioja"],
+    "navarra":     ["navarra"],
+    "emporda":     ["emporda", "empordà"],
+    "montsant":    ["montsant"],
+    "jerez":       ["jerez", "xeres", "sherry", "xerès"],
+    "bierzo":      ["bierzo"]
+  }
+}

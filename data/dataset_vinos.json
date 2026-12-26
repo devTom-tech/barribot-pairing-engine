@@ -1,0 +1,547 @@
+{
+  "vins": [
+    {
+      "id": "v_001",
+      "nom": "Priorat Clàssic Reserva",
+      "tipus": "Negre",
+      "do": "DOQ Priorat",
+      "raim": ["Garnatxa", "Carinyena"],
+      "caracteristiques": "Cos robust, tanins marcats, notes de fruita negra madura i tocs minerals i fumats.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_002",
+      "nom": "Ribera del Duero Jove Roure",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre (Tinto Fino)"],
+      "caracteristiques": "Astringència mitjana, afruitat amb un toc lleuger de fusta i vainilla.",
+      "tags_ideals": ["carn_greixosa", "brasa", "baix", "carn_magra"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_003",
+      "nom": "Ribera del Duero Gran Reserva",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre", "Cabernet Sauvignon"],
+      "caracteristiques": "Molt elegant, tanins polits, notes de cacau, tabac i fruita negra confitada.",
+      "tags_ideals": ["carn_greixosa", "forn", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_004",
+      "nom": "Ribera del Duero Criança Clàssic",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre"],
+      "caracteristiques": "Equilibri perfecte entre fruita madura i fusta especiada. Estructurat.",
+      "tags_ideals": ["carn_greixosa", "forn", "alt", "carn_magra"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_005",
+      "nom": "Rioja Criança Tradicional",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Garnatxa"],
+      "caracteristiques": "Acidesa refrescant, notes de fruits vermells i fusta molt suau i elegant.",
+      "tags_ideals": ["carn_magra", "pasta_tomaquet", "baix", "formatge_curat"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_006",
+      "nom": "Rioja Reserva de Família",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Graciano"],
+      "caracteristiques": "Aromes a cuir, espècies, vainilla i fulla seca. Sedós en boca, de tall clàssic.",
+      "tags_ideals": ["carn_greixosa", "rostit", "alt", "arros_marisc"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_007",
+      "nom": "Rioja Vi de Poble (Jove)",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Maceració Carbònica (Ull de Llebre)"],
+      "caracteristiques": "Explosió de fruita vermella, llaminer, fresc i molt fàcil de beure.",
+      "tags_ideals": ["pasta_formatge", "carn_magra", "baix", "amanida"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_008",
+      "nom": "Borgonya Gran Cru",
+      "tipus": "Blanc",
+      "do": "AOC Bourgogne",
+      "raim": ["Chardonnay"],
+      "caracteristiques": "Blanc amb molt de volum, untuós, notes de mantega i pas per bota de roure.",
+      "tags_ideals": ["peix_blanc", "forn", "alt", "pasta_formatge"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_009",
+      "nom": "Albariño Atlàntic Clàssic",
+      "tipus": "Blanc",
+      "do": "DO Rías Baixas",
+      "raim": ["Albariño"],
+      "caracteristiques": "Acidesa vibrant, molt fresc, notes salines i cítriques (llimona verda).",
+      "tags_ideals": ["peix_blanc", "forn", "baix", "peix_blau", "marisc"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_010",
+      "nom": "Verdejo Rueda Lías",
+      "tipus": "Blanc",
+      "do": "DO Rueda",
+      "raim": ["Verdejo"],
+      "caracteristiques": "Aromes a fonoll i fruita tropical (maracujà). Untuós pel treball sobre lies.",
+      "tags_ideals": ["peix_blau", "arros_marisc", "baix", "carn_magra"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_011",
+      "nom": "Godello Valdeorras",
+      "tipus": "Blanc",
+      "do": "DO Valdeorras",
+      "raim": ["Godello"],
+      "caracteristiques": "Estructurat, notes de poma al forn i mineralitat intensa. Neteja molt bé la boca.",
+      "tags_ideals": ["pasta_formatge", "forn", "alt", "peix_blanc"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_012",
+      "nom": "Champagne Blanc de Blancs",
+      "tipus": "Escumós",
+      "do": "AOC Champagne",
+      "raim": ["Chardonnay"],
+      "caracteristiques": "Bombolla fina, extremadament elegant, acidesa neta i notes de pastisseria i brioix.",
+      "tags_ideals": ["sushi", "alt", "fregit", "marisc"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_013",
+      "nom": "Cava Brut Nature Gran Reserva",
+      "tipus": "Escumós",
+      "do": "DO Cava",
+      "raim": ["Macabeu", "Xarel·lo", "Parellada"],
+      "caracteristiques": "Sec (sense sucre), molt gastronòmic, neteja greixos i arrebossats a la perfecció.",
+      "tags_ideals": ["fregit", "marisc", "peix_blau", "alt", "arros_marisc"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_014",
+      "nom": "Corpinnat Rosat Reserva",
+      "tipus": "Escumós",
+      "do": "Corpinnat",
+      "raim": ["Monastrell", "Garnatxa"],
+      "caracteristiques": "Notes de fruits vermells àcids, bombolla cruixent i molt de volum.",
+      "tags_ideals": ["arros_marisc", "peix_blau", "alt", "sushi"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_015",
+      "nom": "Riesling Trocken (Sec)",
+      "tipus": "Blanc",
+      "do": "Mosel (Alemanya)",
+      "raim": ["Riesling"],
+      "caracteristiques": "Notes de petroli, acidesa alta i un lleuger toc dolç que calma el picant.",
+      "tags_ideals": ["menjar_picant", "sushi", "alt", "amanida"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_016",
+      "nom": "Gewürztraminer Alsacià",
+      "tipus": "Blanc",
+      "do": "AOC Alsace",
+      "raim": ["Gewürztraminer"],
+      "caracteristiques": "Molt aromàtic: préssec, litxi i roses. Textura sedosa i final dolcenc.",
+      "tags_ideals": ["menjar_picant", "sushi", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_017",
+      "nom": "Chianti Classico",
+      "tipus": "Negre",
+      "do": "DOCG Chianti (Itàlia)",
+      "raim": ["Sangiovese"],
+      "caracteristiques": "Acidesa molt marcada (ideal pel tomàquet), cos mitjà i notes de cirera àcida i herbes.",
+      "tags_ideals": ["pasta_tomaquet", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_018",
+      "nom": "Montsant Garnatxa Negra",
+      "tipus": "Negre",
+      "do": "DO Montsant",
+      "raim": ["Garnatxa"],
+      "caracteristiques": "Fruita vermella golosa, suculent, tanins rodons i fàcil de beure. Molt Mediterrani.",
+      "tags_ideals": ["carn_magra", "pasta_tomaquet", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_019",
+      "nom": "Empordà Cupatge Fusta",
+      "tipus": "Negre",
+      "do": "DO Empordà",
+      "raim": ["Carinyena", "Lledoner Pelut"],
+      "caracteristiques": "Potent, amb notes de tramuntana, sotabosc, romaní i pebre negre.",
+      "tags_ideals": ["carn_greixosa", "brasa", "baix", "formatge_curat"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_020",
+      "nom": "Rosat Pàl·lid de la Provença",
+      "tipus": "Rosat",
+      "do": "Côtes de Provence",
+      "raim": ["Cinsault", "Garnatxa"],
+      "caracteristiques": "Color salmó, notes florals blanques, préssec i acidesa molt subtil.",
+      "tags_ideals": ["amanida", "peix_blanc", "baix", "sushi"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_021",
+      "nom": "Navarra Rosat Sagnat",
+      "tipus": "Rosat",
+      "do": "DO Navarra",
+      "raim": ["Garnatxa"],
+      "caracteristiques": "Color viu, estructurat, maduixa intensa. Un rosat amb ànima de negre.",
+      "tags_ideals": ["pasta_tomaquet", "arros_marisc", "baix", "peix_blau"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_022",
+      "nom": "Oporto Vintage",
+      "tipus": "Dolç Fortificat",
+      "do": "DOC Porto",
+      "raim": ["Touriga Nacional"],
+      "caracteristiques": "Extremadament dolç, dens, notes de cacau, panses, figues i alt grau alcohòlic.",
+      "tags_ideals": ["postres_xocolata", "formatge_blau", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_023",
+      "nom": "Pedro Ximénez VOS",
+      "tipus": "Dolç Natural",
+      "do": "DO Jerez",
+      "raim": ["Pedro Ximénez"],
+      "caracteristiques": "Color banús, textura de xarop, sabor a cafè, cacau i dátil. Un postre en si mateix.",
+      "tags_ideals": ["postres_xocolata", "formatge_blau", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_024",
+      "nom": "Moscato d'Asti",
+      "tipus": "Escumós Dolç",
+      "do": "DOCG Moscato d'Asti",
+      "raim": ["Moscatell"],
+      "caracteristiques": "Bombolla suau, baixa graduació (5%), molt dolç i perfumat a raïm fresc.",
+      "tags_ideals": ["postres_fruita", "baix", "menjar_picant"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_025",
+      "nom": "Fino de Jerez",
+      "tipus": "Blanc Fortificat",
+      "do": "DO Jerez",
+      "raim": ["Palomino Fino"],
+      "caracteristiques": "Sec, molt salí (nota d'ametlla i mar), envellit sota vel de flor.",
+      "tags_ideals": ["marisc", "fregit", "sushi", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_026",
+      "nom": "Chablis Premier Cru",
+      "tipus": "Blanc",
+      "do": "AOC Chablis",
+      "raim": ["Chardonnay"],
+      "caracteristiques": "Zero fusta, mineralitat pura (toca a guix o sílex), acidesa elèctrica.",
+      "tags_ideals": ["ostra", "marisc", "sushi", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_027",
+      "nom": "Bordeaux Blend (Marge Esquerre)",
+      "tipus": "Negre",
+      "do": "AOC Haut-Médoc",
+      "raim": ["Cabernet Sauvignon", "Merlot"],
+      "caracteristiques": "Tanins molt severs quan és jove, notes de cassis, pebrot verd i fusta de cedre.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_028",
+      "nom": "Sauvignon Blanc Nova Zelanda",
+      "tipus": "Blanc",
+      "do": "Marlborough",
+      "raim": ["Sauvignon Blanc"],
+      "caracteristiques": "Aromes explosius a fruita de la passió, aranja i notes d'herba tallada. Molt àcid.",
+      "tags_ideals": ["amanida", "formatge_curat", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_029",
+      "nom": "Penedès Xarel·lo Brisa",
+      "tipus": "Blanc Brisat (Orange Wine)",
+      "do": "DO Penedès",
+      "raim": ["Xarel·lo"],
+      "caracteristiques": "Fermentat amb pells, aporta tanins com si fos un negre però manté la frescor.",
+      "tags_ideals": ["peix_blau", "arros_marisc", "formatge_curat", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_030",
+      "nom": "Bierzo Mencía Jove",
+      "tipus": "Negre",
+      "do": "DO Bierzo",
+      "raim": ["Mencía"],
+      "caracteristiques": "Color violaci, notes florals, regalèssia i fruita negra. Molt fresc per a carns blanques.",
+      "tags_ideals": ["carn_magra", "forn", "baix", "pasta_tomaquet"],
+      "pressupost": "baix"
+    },
+
+    {
+      "id": "v_031",
+      "nom": "Pago de los Capellanes Criança",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre (Tinto Fino)"],
+      "caracteristiques": "Equilibrat, fruita negra madura, fusta molt ben integrada i tanins extremadament vellutats.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_032",
+      "nom": "PSI (Peter Sisseck)",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre", "Garnatxa"],
+      "caracteristiques": "Molt fresc i vibrant. Fruita vermella pura amb un toc terrós i molt poca fusta nova. Un Ribera diferent.",
+      "tags_ideals": ["carn_magra", "forn", "alt", "pasta_tomaquet"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_033",
+      "nom": "Aalto",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre (Tinto Fino)"],
+      "caracteristiques": "Potent, estructurat, volum en boca amb notes de regalèssia, cafè, tabac i fruita negra confitada.",
+      "tags_ideals": ["carn_greixosa", "rostit", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_034",
+      "nom": "Malleolus (Emilio Moro)",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre"],
+      "caracteristiques": "Concentrat, intens, amb aromes a fruita negra madura, cacau i espècies. Un final en boca molt llarg.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_035",
+      "nom": "Hacienda Monasterio",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre", "Cabernet Sauvignon", "Merlot"],
+      "caracteristiques": "Elegant, d'estil afrancesat, amb una acidesa refrescant, notes minerals i florals molt seductores.",
+      "tags_ideals": ["carn_magra", "forn", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_036",
+      "nom": "Tomás Postigo (Tercer Año)",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre", "Cabernet Sauvignon", "Merlot"],
+      "caracteristiques": "Criança en roure francès, sedós, notes de fruita vermella i negra amb espècies dolces i cacau fi.",
+      "tags_ideals": ["carn_greixosa", "forn", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_037",
+      "nom": "Carmelo Rodero Criança",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre", "Cabernet Sauvignon"],
+      "caracteristiques": "Molt llaminer, tanins rodons, notes clares de vainilla, torrats elegants i fruita en compota.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt", "pasta_formatge"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_038",
+      "nom": "Flor de Pingus",
+      "tipus": "Negre",
+      "do": "DO Ribera del Duero",
+      "raim": ["Ull de Llebre"],
+      "caracteristiques": "Luxe absolut. Textura increïblement sedosa, profunditat, fruita negra, violetes i una fusta impecable.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt"],
+      "pressupost": "alt"
+    },
+
+    {
+      "id": "v_039",
+      "nom": "Viña Tondonia Reserva",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Garnatxa", "Graciano", "Mazuelo"],
+      "caracteristiques": "Un clàssic atemporal. Notes oxidatives elegants, fusta antiga, vainilla, tabac ross i una acidesa que el fa etern.",
+      "tags_ideals": ["carn_magra", "forn", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_040",
+      "nom": "Castillo Ygay Gran Reserva Especial",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Mazuelo"],
+      "caracteristiques": "Considerat un dels millors vins del món. Complexitat infinita, sedós, notes de tòfona, cacau, fruita madura i espècies.",
+      "tags_ideals": ["carn_greixosa", "rostit", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_041",
+      "nom": "Macán (Vega Sicilia & Rothschild)",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre"],
+      "caracteristiques": "La unió de dos gegants. Un Rioja de tall modern, corpulent, amb fruita negra molt neta, fusta elegant i final mineral.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_042",
+      "nom": "Roda I Reserva",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre"],
+      "caracteristiques": "Fruita negra en la seva màxima expressió (pruna, mora). Tanins impecables, xocolata negra i gran profunditat.",
+      "tags_ideals": ["carn_greixosa", "forn", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_043",
+      "nom": "Prado Enea Gran Reserva (Muga)",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Garnatxa", "Mazuelo", "Graciano"],
+      "caracteristiques": "L'elegància feta vi. Arrodonit per anys de criança, aromes a fruita confitada, canyella, cuir i un pas per boca de vellut.",
+      "tags_ideals": ["carn_magra", "rostit", "alt", "pasta_formatge"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_044",
+      "nom": "Remelluri Reserva",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Garnatxa", "Graciano"],
+      "caracteristiques": "Un vi d'autor de la família Telmo Rodríguez. Molt de terrer, herbes aromàtiques, fruita vermella i una textura ferma.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt", "amanida"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_045",
+      "nom": "Viña Ardanza Reserva",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Garnatxa"],
+      "caracteristiques": "El rei de la relació qualitat-preu en l'alta gamma. Molt especiat, notes de coco, vainilla, cirera i extraordinàriament fresc.",
+      "tags_ideals": ["carn_magra", "pasta_tomaquet", "alt", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_046",
+      "nom": "Torre Muga",
+      "tipus": "Negre",
+      "do": "DOCa Rioja",
+      "raim": ["Ull de Llebre", "Mazuelo", "Graciano"],
+      "caracteristiques": "Un Rioja potent, fosc i concentrat. Aromes torrefactes, pebre negre i fruita molt madura. Demana plats contundents.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt"],
+      "pressupost": "alt"
+    },
+
+    {
+      "id": "v_047",
+      "nom": "Txakoli de Getaria",
+      "tipus": "Blanc",
+      "do": "DO Getariako Txakolina",
+      "raim": ["Hondarrabi Zuri"],
+      "caracteristiques": "Lleuger, pàl·lid i lleugerament petillant. Acidesa vivaç, notes de llimona, herba fresca i un toc marí molt característic del País Basc.",
+      "tags_ideals": ["marisc", "peix_blanc", "fregit", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_048",
+      "nom": "Manzanilla de Sanlúcar",
+      "tipus": "Blanc Fortificat",
+      "do": "DO Manzanilla-Sanlúcar",
+      "raim": ["Palomino Fino"],
+      "caracteristiques": "Germana del Fino però criada a la costa: té una salinitat extrema que la fa insuperable amb ostres, marisc i fregits lleugers.",
+      "tags_ideals": ["ostra", "marisc", "fregit", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_049",
+      "nom": "Vinho Verde Alvarinho",
+      "tipus": "Blanc",
+      "do": "DOC Vinho Verde (Portugal)",
+      "raim": ["Alvarinho"],
+      "caracteristiques": "La versió portuguesa de l'Albariño: lleugerament petillant, fresc, amb notes de llimona, pesca i un final molt net. Ideal per a mariscos i peixos.",
+      "tags_ideals": ["marisc", "peix_blau", "peix_blanc", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_050",
+      "nom": "Cava Brut Clàssic (Entrada de Gamma)",
+      "tipus": "Escumós",
+      "do": "DO Cava",
+      "raim": ["Macabeu", "Xarel·lo", "Parellada"],
+      "caracteristiques": "Bombolla persistent, sec i refrescant. Neteja la boca de greixos i arrebossats. La opció econòmica perfecta quan es vol bombolla.",
+      "tags_ideals": ["fregit", "marisc", "peix_blau", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_051",
+      "nom": "Rioja Blanc Viura Clàssic",
+      "tipus": "Blanc",
+      "do": "DOCa Rioja",
+      "raim": ["Viura"],
+      "caracteristiques": "Fresc i floral, amb notes de poma verda, gessamí i una acidesa molt equilibrada. El blanc econòmic i versàtil de la Rioja.",
+      "tags_ideals": ["peix_blanc", "amanida", "pasta_formatge", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_052",
+      "nom": "Garnacha Jove Castilla y León",
+      "tipus": "Negre",
+      "do": "IGP Castilla y León",
+      "raim": ["Garnatxa"],
+      "caracteristiques": "Vi de fruita neta i abundant: maduixa, cirera, lleuger. Molt fàcil de beure, sense fusta i a un preu imbatible. Ideal per al dia a dia.",
+      "tags_ideals": ["pasta_tomaquet", "carn_magra", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "v_053",
+      "nom": "Sauternes Clos du Baylat",
+      "tipus": "Blanc Dolç",
+      "do": "AOC Sauternes",
+      "raim": ["Sémillon", "Sauvignon Blanc"],
+      "caracteristiques": "Dolçor opulenta d'or liquid: mel, albaricoc confitat, vainilla i un toc botritic inconfusible. Perfecte per a postres i formatge blau.",
+      "tags_ideals": ["postres_fruita", "formatge_blau", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "v_054",
+      "nom": "Passito di Pantelleria",
+      "tipus": "Dolç Natural",
+      "do": "DOC Pantelleria (Itàlia)",
+      "raim": ["Zibibbo (Moscatell d'Alexandrià)"],
+      "caracteristiques": "Raïm assecat al sol de Sicília. Amber intens, dolçor concentrada a dàtil, albercoc sec, caramel i flors. Un vi únic del Mediterrani.",
+      "tags_ideals": ["postres_fruita", "postres_xocolata", "alt"],
+      "pressupost": "alt"
+    }
+  ]
+}

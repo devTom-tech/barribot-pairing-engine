@@ -1,0 +1,132 @@
+{
+  "cerveses": [
+    {
+      "id": "c_001",
+      "nom": "IPA Artesanal Resinosa",
+      "estil": "India Pale Ale (IPA)",
+      "caracteristiques": "Alt amargor (IBU alt), notes de pi, cítrics i resina. Neteja molt bé el greix.",
+      "tags_ideals": ["carn_greixosa", "brasa", "baix", "formatge_blau"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_002",
+      "nom": "Imperial Stout de Barrica",
+      "estil": "Imperial Stout",
+      "caracteristiques": "Cervesa negra molt densa, notes de cafè, xocolata negra i fusta. Alt grau alcohòlic.",
+      "tags_ideals": ["carn_greixosa", "brasa", "alt", "postres_xocolata", "formatge_curat"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "c_003",
+      "nom": "Witbier Belga",
+      "estil": "Cervesa de Blat (Witbier)",
+      "caracteristiques": "Lleugera, tèrbola, amb notes de llavor de coriandre i pell de taronja. Molt refrescant.",
+      "tags_ideals": ["peix_blanc", "forn", "baix", "amanida"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_004",
+      "nom": "Gueuze Tradicional",
+      "estil": "Lambic / Sour Ale",
+      "caracteristiques": "Fermentació espontània, molt àcida, complexa i amb tocs de sidra o poma verda.",
+      "tags_ideals": ["fregit", "peix_blanc", "alt", "marisc"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "c_005",
+      "nom": "Rice Lager Japonesa",
+      "estil": "Lager d'Arròs",
+      "caracteristiques": "Extremadament seca, neta, transparent i neutra. No interfereix en sabors delicats.",
+      "tags_ideals": ["sushi", "baix", "peix_blau"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_006",
+      "nom": "Hefeweizen",
+      "estil": "Cervesa de Blat Alemanya",
+      "caracteristiques": "Notes clares de plàtan i clau d'olor. Textura sedosa i dolçor que calma el foc.",
+      "tags_ideals": ["menjar_picant", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_007",
+      "nom": "American Pale Ale",
+      "estil": "Pale Ale Americana",
+      "caracteristiques": "Amargor moderat, notes de cítrics i pineda dels llúpols americans. Equilibrada entre fruita i malta. Molt versàtil per a proteïnes a la planxa.",
+      "tags_ideals": ["carn_magra", "brasa", "fregit", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_008",
+      "nom": "Saison Belga",
+      "estil": "Saison / Farmhouse Ale",
+      "caracteristiques": "Originalment feta pels camperols belgues. Molt seca, carbonatació alta, notes de pebre blanc, llimona i herbes silvestres. Neteja perfectament.",
+      "tags_ideals": ["amanida", "peix_blanc", "fregit", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_009",
+      "nom": "Dunkel Bavaresa",
+      "estil": "Munich Dunkel (Lager Fosca)",
+      "caracteristiques": "Lager fosca de Munic: dolça i suau, notes de pa de centeno, caramel i xocolata amb llet. Cos mitjà i molt poca amargor. Excel·lent amb plats consistents.",
+      "tags_ideals": ["carn_greixosa", "forn", "rostit", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_010",
+      "nom": "Tripel Belga d'Abadia",
+      "estil": "Belgian Tripel",
+      "caracteristiques": "Alta graduació (9%), color daurat, escuma densa. Notes de pera, banana, especiada i un final sec. La cervesa monàstica per excel·lència.",
+      "tags_ideals": ["pasta_formatge", "formatge_curat", "alt"],
+      "pressupost": "alt"
+    },
+    {
+      "id": "c_011",
+      "nom": "Robust Porter",
+      "estil": "Porter Americana",
+      "caracteristiques": "Cervesa fosca però no tan densa com una Stout. Notes de xocolata negra, cafè i caramel torrat. Complement ideal per postres de xocolata i formatges blaus.",
+      "tags_ideals": ["postres_xocolata", "formatge_blau", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_012",
+      "nom": "Märzen (Oktoberfest)",
+      "estil": "Märzen / Lager Ambar",
+      "caracteristiques": "La cervesa de la festa de Munic. Color ambre daurat, notes de pa torrat, mel i caramel. Equilibrada, refrescant i molt gastronòmica.",
+      "tags_ideals": ["carn_magra", "brasa", "arros_marisc", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_013",
+      "nom": "Session IPA",
+      "estil": "Session India Pale Ale",
+      "caracteristiques": "Versió lleugera d'una IPA: baixa graduació (3.5-4.5%), molt aromàtica amb llúpols tropicals i cítrics, poca amargor. Fàcil de beure i molt marinera.",
+      "tags_ideals": ["sushi", "peix_blau", "marisc", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_014",
+      "nom": "Czech Pilsner (Pilsner Urquell estil)",
+      "estil": "Bohemian Pilsner",
+      "caracteristiques": "El model original del regal: molt clara, suau, amargor floral de llúpols Saaz i un cos cremós. Complementa perfectament plats senzills de pasta i carns blanques.",
+      "tags_ideals": ["pasta_tomaquet", "carn_magra", "fregit", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_015",
+      "nom": "Berliner Weisse",
+      "estil": "Berliner Weisse (Sour Ale)",
+      "caracteristiques": "Molt àcida i lleugera (3%). Tèrbola, refrescant, notes de iogurt i llimona. La beguda d'estiu berlinesana que neteja el paladar sense saturar.",
+      "tags_ideals": ["amanida", "peix_blanc", "sushi", "baix"],
+      "pressupost": "baix"
+    },
+    {
+      "id": "c_016",
+      "nom": "Stout Irlandesa (Dry Stout)",
+      "estil": "Dry Stout",
+      "caracteristiques": "Negra, seca i no tan forta com sembla (4.2%). Notes de cafè torrat, cacau amarg i un final molt sec. Cremositat característica de l'escuma compacta.",
+      "tags_ideals": ["carn_greixosa", "rostit", "formatge_blau", "baix"],
+      "pressupost": "baix"
+    }
+  ]
+}

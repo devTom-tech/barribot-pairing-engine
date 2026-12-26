@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barribot — Sommelier Expert</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<!-- Partícules de fons -->
+<canvas id="canvas-bg"></canvas>
+
+<!-- ══════════════════════════════════════════════════
+     LAYOUT: Sidebar + Chat
+     ══════════════════════════════════════════════════ -->
+<div class="layout">
+
+  <!-- ────────────────────────────────
+       SIDEBAR ESQUERRA
+       ──────────────────────────────── -->
+  <aside class="sidebar">
+    <div class="sidebar-scroll">
+
+      <!-- Avatar + Nom -->
+      <div class="avatar-wrap">
+        <div class="avatar-circle" id="avatar-circle">?</div>
+        <div class="avatar-name"  id="avatar-name">—</div>
+        <div class="avatar-pref"  id="avatar-pref">—</div>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <!-- Celler privat -->
+      <div class="sidebar-section-title">🗝️ El teu Celler</div>
+      <div class="celler-list" id="celler-list">
+        <span class="bottle-empty">Cap ampolla registrada.</span>
+      </div>
+      <button class="edit-celler-toggle" onclick="toggleEditCeller()">✏️ Editar celler</button>
+      <div class="edit-celler-wrap" id="edit-celler-wrap">
+        <textarea id="celler-textarea" placeholder="Rioja Reserva 2019, Albariño..."></textarea>
+        <button onclick="saveCeller()">💾 Guardar</button>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <!-- Maridatges recents -->
+      <div class="sidebar-section-title">📜 Maridatges recents</div>
+      <div class="history-list" id="history-list">
+        <span class="history-empty">Encara no tens maridatges guardats.</span>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="sidebar-footer">
+      <button class="btn-logout" onclick="logout()">🚪 Tancar Sessió</button>
+    </div>
+  </aside>
+
+  <!-- ────────────────────────────────
+       ÀREA DE CHAT
+       ──────────────────────────────── -->
+  <main class="chat-wrap">
+
+    <!-- Header -->
+    <div class="chat-header">
+      <h1>🍷 Barribot — Sommelier Expert</h1>
+      <div class="chat-header-sub">Motor d'inferència propi · Datasets locals · 100% offline</div>
+      <div class="gold-line"></div>
+    </div>
+
+    <!-- Missatges -->
+    <div class="messages" id="messages"></div>
+
+    <!-- Zona d'input -->
+    <div class="input-zone">
+
+      <!-- Suggestions chips (afegeix al missatge, no envia) -->
+      <div class="suggestions" id="suggestions">
+        <button class="chip" data-text="Carn">🥩 Carn</button>
+        <button class="chip" data-text="Peix blanc">🐟 Peix blanc</button>
+        <button class="chip" data-text="Marisc">🦐 Marisc</button>
+        <button class="chip" data-text="Sushi">🍣 Sushi</button>
+        <button class="chip" data-text="Pasta">🍝 Pasta</button>
+        <button class="chip" data-text="Formatge blau">🧀 Formatge blau</button>
+        <button class="chip" data-text="Sorprèn-me!">🎲 Sorprèn-me!</button>
+      </div>
+
+      <!-- Tags de cocció -->
+      <div class="cook-row">
+        <span class="cook-label">🔥 Cocció:</span>
+        <button class="btn-cook" data-cook="a la brasa"  title="Brasa / Barbacoa">🔥 Brasa</button>
+        <button class="btn-cook" data-cook="al forn"     title="Al forn / Hornejat">🫙 Al forn</button>
+        <button class="btn-cook" data-cook="fregit"      title="Fregit / Arrebossat">🍳 Fregit</button>
+        <button class="btn-cook" data-cook="rostit"      title="Rostit / Estofat">🍖 Rostit</button>
+        <button class="btn-cook" data-cook="a la planxa" title="Planxa / Graella">🥘 Planxa</button>
+      </div>
+
+      <!-- Filtres de pressupost ràpids -->
+      <div class="budget-row">
+        <span class="cook-label">💰 Pressupost:</span>
+        <button class="btn-budget" data-budget="pressupost baix"  title="Econòmic">€ Econòmic</button>
+        <button class="btn-budget" data-budget="pressupost alt"    title="Premium">€€€ Premium</button>
+      </div>
+
+      <!-- Input + Send -->
+      <div class="input-row">
+        <textarea
+          class="chat-input"
+          id="chat-input"
+          placeholder="Ex: Avui faré una graella de carn, vull alguna cosa de la Rioja..."
+          rows="1"
+        ></textarea>
+        <button class="btn-send" id="btn-send" title="Enviar">🍷</button>
+      </div>
+
+    </div>
+  </main>
+
+</div><!-- /layout -->
+
+<!-- ══════════════════════════════════════════════════
+     MODAL — Detall maridatge de l'historial
+     ══════════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-title" id="modal-title">—</div>
+    <div class="modal-meta"  id="modal-meta"></div>
+  </div>
+</div>
+
+<!-- Lògica de l'app -->
+<script src="/static/js/app.js" defer></script>
+
+</body>
+</html>
